@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10121d">
+  <meta name="description" content="Meet someone new. Start a random conversation on TwoSoul.">
+  <title>TwoSoul — Meet someone new</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span>Two<span>Soul</span></span></a>
+    <nav><a href="#how">How it works</a><a href="#safety">Safety</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="top-cta" href="#start">Start chatting <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> A little hello can go a long way</div>
+        <h1>Somewhere out there,<br><em>someone</em> is waiting<br>to meet you.</h1>
+        <p class="lead">Step into a spontaneous conversation. No pressure, no profile perfection — just two people and a new beginning.</p>
+        <div class="actions">
+          <button class="primary-btn" id="startBtn">Find a stranger <span>→</span></button>
+          <a class="secondary-link" href="#how">See how it works <span>↓</span></a>
+        </div>
+        <div class="trust-row"><div class="avatars"><i>J</i><i>M</i><i>A</i><i>+</i></div><span>A fresh conversation starts with one click.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-note note-top">✧ &nbsp; Say hello to the unexpected</div>
+        <div class="chat-card">
+          <div class="card-head"><span class="online"><b></b> READY TO CONNECT</span><span class="dots">•••</span></div>
+          <div class="person person-left"><div class="avatar avatar-purple">☻</div><div><strong>You</strong><small>Somewhere in the world</small></div></div>
+          <div class="connector"><span>✦</span><div></div><span>✦</span></div>
+          <div class="person person-right"><div class="avatar avatar-orange">☺</div><div><strong>Someone new</strong><small>A conversation away</small></div></div>
+          <div class="message-preview"><span>✧</span> “Hey! How’s your day going?”</div>
+        </div>
+        <div class="floating-note note-bottom"><span class="spark">✳</span> New people. New perspectives.</div>
+      </div>
+    </section>
+
+    <section class="start-panel" id="how">
+      <div><span class="section-kicker">YOUR NEXT CONVERSATION</span><h2>Choose how to connect.</h2><p>Pick a way to say hello. More ways to meet are coming soon.</p></div>
+      <div class="mode-grid">
+        <button class="mode-card selected" data-mode="text"><span class="mode-icon">☷</span><strong>Text chat</strong><small>Start with a simple hello.</small><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="video"><span class="mode-icon">▣</span><strong>Video chat</strong><small>Face-to-face conversations.</small><span class="mode-arrow">↗</span><span class="coming">COMING SOON</span></button>
+      </div>
+      <div class="notice" id="notice" role="status">Text chat preview selected. Press “Find a stranger” to try the demo.</div>
+    </section>
+
+    <section class="bottom-row" id="safety">
+      <div><span class="section-kicker">GOOD CONVERSATIONS START WITH RESPECT</span><h2>Be curious.<br><em>Be kind.</em> Stay safe.</h2></div>
+      <p>Never share passwords, financial details, your home address, or other sensitive information with strangers. You can leave a conversation whenever you want.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>Two<span>Soul</span></span></a><span>Made for meaningful chance encounters.</span><span>© <span id="year"></span> TwoSoul</span></footer>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-symbol">✦</div><span class="section-kicker">DEMO EXPERIENCE</span>
+      <h2 id="modalTitle">Your next hello starts here.</h2>
+      <p>This is the first design preview of TwoSoul. Real stranger matching and live chat will be connected after the backend is set up.</p>
+      <button class="primary-btn" id="gotIt">Got it <span>→</span></button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
